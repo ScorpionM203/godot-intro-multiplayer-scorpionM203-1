@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bcf2gnpmbeyxg"]
+
+[ext_resource type="Script" uid="uid://ctty3wyohvdbi" path="res://scripts/Multiplayer/spawn_manager.gd" id="1_oxkht"]
+
+[node name="SpawnManager" type="Node" unique_id=471997983]
+script = ExtResource("1_oxkht")
+metadata/_custom_type_script = "uid://ctty3wyohvdbi"
