@@ -8,12 +8,20 @@
 
 config_version=5
 
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
 [application]
 
 config/name="godot-intro-multiplayer-ref"
 run/main_scene="uid://wdtx61fmwthf"
-config/features=PackedStringArray("4.4", "Forward Plus")
+config/features=PackedStringArray("4.7", "Forward Plus")
 boot_splash/image="uid://dyh6r887he05y"
+
+[autoload]
+
+NetworkManager="*uid://c1yv4oj2gmaqf"
 
 [display]
 
