@@ -1,4 +1,4 @@
-[gd_resource type="SpriteFrames" load_steps=14 format=3 uid="uid://djepmkigcjqks"]
+[gd_resource type="SpriteFrames" format=3 uid="uid://djepmkigcjqks"]
 
 [ext_resource type="Texture2D" uid="uid://de0ebmttnh5fj" path="res://assets/ship1_sprite_sheet.png" id="1_kbnwl"]
 [ext_resource type="Texture2D" uid="uid://bhuoan3esj77y" path="res://assets/ship2_sprite_sheet.png" id="2_obc6e"]
@@ -92,7 +92,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_obc6e")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }, {
@@ -121,7 +121,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_41jai")
 }],
-"loop": true,
+"loop": 1,
 "name": &"ship2",
 "speed": 5.0
 }]
