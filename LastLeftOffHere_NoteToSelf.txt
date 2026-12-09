@@ -1,7 +1,10 @@
 NOTES TO SELF, HERE IS WHERE I LEFT OF:
 	
 	FOR TUTORIAL: https://www.youtube.com/watch?v=tWLZNCJISYU 
-	I LEFT OFF AT 29:09 IN THE VIDEO.
+	I LEFT OFF AT 51:53 IN THE VIDEO.
 	
-	WE HAD HOOKED UP MENU BUTTONS, ETSABLISHED CONNECTION, AND THEN SPAWNED THE HOST PLAYER IN THE HOSTS VERSION OF THE GAME. NEXT AGENDA WILL BE TO ADD THE CLIENTS PLAYER, SYNC THE TWO 
-	PLAYERS FOR ONE ANOTHER'S GAME, AND HANDLE CLIENT INPUT PROPERLY.
+	Properly spawning players, inputs owned by local client and sends this to host. Host does the moving based on that and then sends the data to sync the client to whats 
+	happening. Also learned to filter who the input data is sent to, so that only the host is sent data.
+	
+	Next steps: While I need to continue to S4 of the tutorial, I'd like to look over the code and Godot node connections to understand what's going on a little better.
+	Think: how come the clients can join and then have all the already existing players spawned in from the host side so well?

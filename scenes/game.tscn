@@ -13,6 +13,10 @@
 script = ExtResource("1_u5sy4")
 player_scene = ExtResource("2_gee14")
 
+[node name="MultiplayerSpawner" type="MultiplayerSpawner" parent="." unique_id=1578688607]
+_spawnable_scenes = PackedStringArray("uid://c8lhimkedr6pn")
+spawn_path = NodePath("../SpawnPath")
+
 [node name="World" type="Node2D" parent="." unique_id=1391870823]
 
 [node name="Backgrounds" type="Node2D" parent="World" unique_id=371598715]
