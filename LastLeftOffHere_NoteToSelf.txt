@@ -1,10 +1,7 @@
 NOTES TO SELF, HERE IS WHERE I LEFT OF:
 	
 	FOR TUTORIAL: https://www.youtube.com/watch?v=tWLZNCJISYU 
-	I LEFT OFF AT 51:53 IN THE VIDEO.
+	I LEFT OFF AT 56:43 IN THE VIDEO.
 	
-	Properly spawning players, inputs owned by local client and sends this to host. Host does the moving based on that and then sends the data to sync the client to whats 
-	happening. Also learned to filter who the input data is sent to, so that only the host is sent data.
-	
-	Next steps: While I need to continue to S4 of the tutorial, I'd like to look over the code and Godot node connections to understand what's going on a little better.
-	Think: how come the clients can join and then have all the already existing players spawned in from the host side so well?
+	Made host and client have different models. Half fixed some errors with leaving clients. The host has no errors but the client does.
+	Next stop, weapons.
