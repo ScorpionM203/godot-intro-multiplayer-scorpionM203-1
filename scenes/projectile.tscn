@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://it4oa77kp72j"]
+
+[ext_resource type="Script" uid="uid://cgc78aijmyrhd" path="res://projectile.gd" id="1_a85iw"]
+[ext_resource type="SpriteFrames" uid="uid://cuo2tavbvbfcv" path="res://assets/projectile_sprite_frames.tres" id="2_q3m7n"]
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_q3m7n"]
+properties/0/path = NodePath(".:position")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+properties/1/path = NodePath(".:flip_projectile")
+properties/1/spawn = true
+properties/1/replication_mode = 0
+
+[node name="Projectile" type="Area2D" unique_id=2001134297 node_paths=PackedStringArray("projectile_sprite")]
+script = ExtResource("1_a85iw")
+projectile_sprite = NodePath("AnimatedSprite2D")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=857882178]
+sprite_frames = ExtResource("2_q3m7n")
+autoplay = "default"
+
+[node name="ProjectileSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=1121741027]
+replication_config = SubResource("SceneReplicationConfig_q3m7n")

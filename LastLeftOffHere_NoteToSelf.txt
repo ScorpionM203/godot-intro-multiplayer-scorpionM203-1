@@ -1,7 +1,8 @@
 NOTES TO SELF, HERE IS WHERE I LEFT OF:
 	
 	FOR TUTORIAL: https://www.youtube.com/watch?v=tWLZNCJISYU 
-	I LEFT OFF AT 56:43 IN THE VIDEO.
+	I LEFT OFF AT 1:08:03 IN THE VIDEO.
 	
-	Made host and client have different models. Half fixed some errors with leaving clients. The host has no errors but the client does.
-	Next stop, weapons.
+	Players can spawn projectiles, in a host authoritative manner. they face the correct direction.
+	Projectiles are synced from host to client.
+	next stop is to add colliders and proper movement to the projectiles.

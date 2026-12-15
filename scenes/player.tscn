@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://cnirl4fbcu71k" path="res://scripts/player.gd" id="1_3vyb7"]
 [ext_resource type="SpriteFrames" uid="uid://djepmkigcjqks" path="res://assets/ship_sprite_frames.tres" id="2_g2els"]
 [ext_resource type="Script" uid="uid://b4mghomb5d1ju" path="res://scenes/player_input.gd" id="3_qhqgy"]
+[ext_resource type="Script" uid="uid://b37akwwhip51w" path="res://scripts/weapon.gd" id="4_dqkch"]
+[ext_resource type="PackedScene" uid="uid://it4oa77kp72j" path="res://scenes/projectile.tscn" id="5_qlg0r"]
 
 [sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_g2els"]
 properties/0/path = NodePath(".:position")
@@ -44,3 +46,16 @@ script = ExtResource("3_qhqgy")
 
 [node name="InputSynchronizer" type="MultiplayerSynchronizer" parent="PlayerInput" unique_id=1235873704]
 replication_config = SubResource("SceneReplicationConfig_qhqgy")
+
+[node name="Weapon" type="Node2D" parent="." unique_id=46481557 node_paths=PackedStringArray("player_input", "projectile_spawn_path")]
+script = ExtResource("4_dqkch")
+player_input = NodePath("../PlayerInput")
+projectile = ExtResource("5_qlg0r")
+projectile_spawn_path = NodePath("../Projectiles")
+
+[node name="ProjectileSpawner" type="MultiplayerSpawner" parent="Weapon" unique_id=916044284]
+_spawnable_scenes = PackedStringArray("uid://it4oa77kp72j")
+spawn_path = NodePath("../../Projectiles")
+
+[node name="Projectiles" type="Node2D" parent="." unique_id=1239125454]
+top_level = true
